@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Бронювання туру — TravelPro Tours</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="inner-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">TravelPro<span>Tours</span></a>
+      <button class="menu-toggle" aria-label="Відкрити меню">☰</button>
+      <div class="nav-links">
+        <a href="index.html">Головна</a>
+        <a href="tours.html">Тури</a>
+        <a href="booking.html">Бронювання</a>
+        <a href="contacts.html">Контакти</a>
+      </div>
+    </nav>
+    <div class="page-title">
+      <p class="eyebrow">Заявка на тур</p>
+      <h1>Залиште дані — ми підберемо найкращий варіант</h1>
+    </div>
+  </header>
+
+  <main class="section booking-layout">
+    <form class="booking-form" id="bookingForm">
+      <label>Ваше ім’я
+        <input type="text" name="name" placeholder="Наприклад: Андрій" required />
+      </label>
+
+      <label>Email
+        <input type="email" name="email" placeholder="name@email.com" required />
+      </label>
+
+      <label>Телефон
+        <input type="tel" name="phone" placeholder="+380..." required />
+      </label>
+
+      <label>Країна або напрямок
+        <input type="text" name="destination" placeholder="Туреччина, Єгипет, Греція..." />
+      </label>
+
+      <div class="form-row">
+        <label>Дата виїзду
+          <input type="date" name="startDate" />
+        </label>
+        <label>Кількість туристів
+          <input type="number" name="people" min="1" value="2" />
+        </label>
+      </div>
+
+      <label>Бюджет
+        <select name="budget">
+          <option>До 700 €</option>
+          <option>700–1000 €</option>
+          <option>1000–1500 €</option>
+          <option>Понад 1500 €</option>
+        </select>
+      </label>
+
+      <label>Побажання до туру
+        <textarea name="message" rows="5" placeholder="Напишіть бажаний готель, харчування, місто вильоту, тип відпочинку..."></textarea>
+      </label>
+
+      <button class="btn primary" type="submit">Надіслати заявку</button>
+      <p class="form-note" id="formNote"></p>
+    </form>
+
+    <aside class="info-panel">
+      <h2>Що буде після заявки?</h2>
+      <ol>
+        <li>Ми аналізуємо ваші побажання.</li>
+        <li>Підбираємо 3–5 релевантних турів.</li>
+        <li>Погоджуємо деталі та бронюємо найкращий варіант.</li>
+      </ol>
+      <p>
+        Ця форма демонстраційна: дані не відправляються на сервер, але сайт готовий
+        до підключення реальної CRM або email-відправки.
+      </p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>© Shymko Andrii 2026</p>
+    <a href="mailto:simkoa99@gmail.com">simkoa99@gmail.com</a>
+  </footer>
+</body>
+</html>

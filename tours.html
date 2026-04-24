@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Тури — TravelPro Tours</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="inner-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">TravelPro<span>Tours</span></a>
+      <button class="menu-toggle" aria-label="Відкрити меню">☰</button>
+      <div class="nav-links">
+        <a href="index.html">Головна</a>
+        <a href="tours.html">Тури</a>
+        <a href="booking.html">Бронювання</a>
+        <a href="contacts.html">Контакти</a>
+      </div>
+    </nav>
+    <div class="page-title">
+      <p class="eyebrow">Каталог турів</p>
+      <h1>Актуальні туристичні пропозиції</h1>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="filters">
+      <input id="tourSearch" type="search" placeholder="Пошук: країна, місто, тип відпочинку..." />
+      <select id="tourType">
+        <option value="">Усі типи</option>
+        <option value="beach">Пляжний</option>
+        <option value="family">Сімейний</option>
+        <option value="city">Екскурсійний</option>
+        <option value="romantic">Романтичний</option>
+      </select>
+    </div>
+
+    <div class="tour-grid" id="tourGrid">
+      <article class="offer" data-type="beach" data-text="туреччина анталія пляжний all inclusive">
+        <img src="images/turkey.svg" alt="Туреччина" />
+        <div class="offer-body">
+          <span class="tag">Пляжний</span>
+          <h2>Анталія, Туреччина</h2>
+          <p>7 ночей · All Inclusive · готель 5★ · трансфер включено</p>
+          <div class="price">від 690 €</div>
+          <a class="btn primary" href="booking.html">Забронювати</a>
+        </div>
+      </article>
+
+      <article class="offer" data-type="beach" data-text="єгипет шарм ель шейх море риф пляжний">
+        <img src="images/egypt.svg" alt="Єгипет" />
+        <div class="offer-body">
+          <span class="tag">Пляжний</span>
+          <h2>Шарм-ель-Шейх, Єгипет</h2>
+          <p>8 ночей · харчування All Inclusive · готель біля моря</p>
+          <div class="price">від 760 €</div>
+          <a class="btn primary" href="booking.html">Забронювати</a>
+        </div>
+      </article>
+
+      <article class="offer" data-type="family" data-text="греція крит сімейний відпочинок море">
+        <img src="images/greece.svg" alt="Греція" />
+        <div class="offer-body">
+          <span class="tag">Сімейний</span>
+          <h2>Крит, Греція</h2>
+          <p>7 ночей · сніданки · сімейний готель · дитяча інфраструктура</p>
+          <div class="price">від 890 €</div>
+          <a class="btn primary" href="booking.html">Забронювати</a>
+        </div>
+      </article>
+
+      <article class="offer" data-type="city" data-text="італія рим екскурсійний тур культура">
+        <img src="images/italy.svg" alt="Італія" />
+        <div class="offer-body">
+          <span class="tag">Екскурсійний</span>
+          <h2>Рим, Італія</h2>
+          <p>4 ночі · екскурсії · центральний готель · сніданки</p>
+          <div class="price">від 540 €</div>
+          <a class="btn primary" href="booking.html">Забронювати</a>
+        </div>
+      </article>
+
+      <article class="offer" data-type="romantic" data-text="іспанія майорка романтичний пляжний">
+        <img src="images/spain.svg" alt="Іспанія" />
+        <div class="offer-body">
+          <span class="tag">Романтичний</span>
+          <h2>Майорка, Іспанія</h2>
+          <p>6 ночей · готель 4★ · море · ідеально для пари</p>
+          <div class="price">від 820 €</div>
+          <a class="btn primary" href="booking.html">Забронювати</a>
+        </div>
+      </article>
+
+      <article class="offer" data-type="city" data-text="франція париж екскурсійний романтичний">
+        <img src="images/france.svg" alt="Франція" />
+        <div class="offer-body">
+          <span class="tag">Екскурсійний</span>
+          <h2>Париж, Франція</h2>
+          <p>3 ночі · готель у місті · романтичний weekend tour</p>
+          <div class="price">від 610 €</div>
+          <a class="btn primary" href="booking.html">Забронювати</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© Shymko Andrii 2026</p>
+    <a href="mailto:simkoa99@gmail.com">simkoa99@gmail.com</a>
+  </footer>
+</body>
+</html>

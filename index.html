@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelPro Tours — пошук і бронювання турів</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">TravelPro<span>Tours</span></a>
+      <button class="menu-toggle" aria-label="Відкрити меню">☰</button>
+      <div class="nav-links">
+        <a href="index.html">Головна</a>
+        <a href="tours.html">Тури</a>
+        <a href="booking.html">Бронювання</a>
+        <a href="contacts.html">Контакти</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Професійний підбір туристичних турів</p>
+        <h1>Знайди свою ідеальну подорож за кілька хвилин</h1>
+        <p>
+          Підбираємо пляжні, екскурсійні, сімейні та романтичні тури з урахуванням бюджету,
+          дат, країни та побажань до готелю.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="tours.html">Переглянути тури</a>
+          <a class="btn secondary" href="booking.html">Залишити заявку</a>
+        </div>
+      </div>
+
+      <div class="search-card">
+        <h2>Швидкий пошук туру</h2>
+        <form id="quickSearchForm">
+          <label>Країна
+            <select id="country">
+              <option value="">Будь-яка</option>
+              <option>Туреччина</option>
+              <option>Єгипет</option>
+              <option>Греція</option>
+              <option>Іспанія</option>
+              <option>Італія</option>
+            </select>
+          </label>
+          <label>Бюджет до
+            <select id="budget">
+              <option value="">Будь-який</option>
+              <option value="700">700 €</option>
+              <option value="1000">1000 €</option>
+              <option value="1500">1500 €</option>
+              <option value="2000">2000 €</option>
+            </select>
+          </label>
+          <label>Дата виїзду
+            <input type="date" id="date" />
+          </label>
+          <button class="btn primary full" type="submit">Підібрати</button>
+        </form>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Популярні напрямки</p>
+        <h2>Найкращі тури сезону</h2>
+      </div>
+
+      <div class="cards">
+        <article class="tour-card">
+          <img src="images/turkey.svg" alt="Туреччина" />
+          <div>
+            <h3>Туреччина, Анталія</h3>
+            <p>All Inclusive, 7 ночей, готель 5★, виліт з Варшави.</p>
+            <strong>від 690 €</strong>
+          </div>
+        </article>
+
+        <article class="tour-card">
+          <img src="images/egypt.svg" alt="Єгипет" />
+          <div>
+            <h3>Єгипет, Шарм-ель-Шейх</h3>
+            <p>Пляжний відпочинок, кораловий риф, 8 ночей.</p>
+            <strong>від 760 €</strong>
+          </div>
+        </article>
+
+        <article class="tour-card">
+          <img src="images/greece.svg" alt="Греція" />
+          <div>
+            <h3>Греція, Крит</h3>
+            <p>Сімейний тур, сніданки, 7 ночей, готель біля моря.</p>
+            <strong>від 890 €</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split">
+      <div>
+        <p class="eyebrow">Чому ми</p>
+        <h2>Турагент, який думає про деталі</h2>
+        <p>
+          Ми не просто показуємо список турів, а допомагаємо підібрати оптимальний варіант:
+          перевіряємо локацію готелю, тип харчування, трансфер, відгуки та умови оплати.
+        </p>
+      </div>
+      <div class="features">
+        <div><b>01</b><span>Підбір під бюджет</span></div>
+        <div><b>02</b><span>Консультація перед бронюванням</span></div>
+        <div><b>03</b><span>Підтримка під час подорожі</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© Shymko Andrii 2026</p>
+    <a href="mailto:simkoa99@gmail.com">simkoa99@gmail.com</a>
+  </footer>
+</body>
+</html>
